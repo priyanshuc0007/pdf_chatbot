@@ -4,3 +4,5 @@ data
 db
 _pycache_
 .gradio
+experiments
+chroma_db

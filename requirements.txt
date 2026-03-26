@@ -6,3 +6,13 @@ gradio
 python-dotenv
 langchain_groq
 langchain-community
+nltk
+openai
+fastapi
+uvicorn
+Faiss
+langchain-openai
+transformers 
+accelerate
+peft 
+bitsandbytes
